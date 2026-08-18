@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: Controlled extended-source V1 marker
+    conditions:
+      - label = extends-v1-probe
+    actions:
+      comment:
+        message: MRG-EXTENDS-SOURCE-V1
